@@ -69,6 +69,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 .blank{color:#9aa3b5}
 .mix{display:flex;gap:8px;margin-top:4px}.mix span{flex:1;border:2px dashed var(--blue);border-radius:8px 12px 6px 14px;text-align:center;padding:2px 0}
 @media(max-width:700px){.op{grid-template-columns:minmax(0,1fr)}.op .wide,.op .two{grid-column:auto}}
+.qa h3{margin:14px 0 2px}.qa p{margin:0 0 6px;line-height:28px}
 @media(max-width:700px){.grid3,.grid2{grid-template-columns:minmax(0,1fr)}.tri{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){body{font-size:17px}.page{padding:56px 16px 32px 50px}.page::before{left:38px}.page::after{left:8px;width:16px;background-size:16px 46px}.tri{grid-template-columns:minmax(0,1fr)}.arr{width:40px}}
 @media(prefers-reduced-motion:no-preference){.page{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateY(10px)}}}
@@ -84,7 +85,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 </svg>
 
 <nav aria-label="Páginas">
-  <a href="#mapa">1 · mapa</a><a href="#caixa">2 · caixa</a><a href="#estoque">3 · estoque</a><a href="#canais">4 · canais</a><a href="#consultoras">5 · consultoras</a><a href="#ritual">6 · sucesso + ritual</a><a href="#destino">7 · onde vamos chegar</a><a href="#mensagem">8 · msg p/ dona</a>
+  <a href="#mapa">1 · mapa</a><a href="#caixa">2 · caixa</a><a href="#estoque">3 · estoque</a><a href="#canais">4 · canais</a><a href="#consultoras">5 · consultoras</a><a href="#ritual">6 · sucesso + ritual</a><a href="#destino">7 · onde vamos chegar</a><a href="#mensagem">8 · perguntas à Vanessa</a>
 </nav>
 
 <main class="wrap">
@@ -97,18 +98,18 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 
   <div class="grid2">
     <div>
-      <h3>Onde ela está</h3>
+      <h3>Ponto de partida</h3>
       <ul>
-        <li>fábrica (Margiota) fechou → <span class="hl">~25 mil peças em casa</span> <span class="cv">(estimativa dela)</span></li>
-        <li>ticket médio de venda hoje: <b>~R$50</b> → estoque vale ~<b>R$1,25 mi</b> a esse preço</li>
-        <li><b>Zinzane</b>: private label que a Margiota fabricou; a Zinzane está em RJ, mas o estoque já é da Vanessa · <b>ticket maior, menos peças</b></li>
+        <li>fábrica (Margiota) fechou → <span class="hl">~25 mil peças em casa</span> <span class="cv">(estimativa da Vanessa)</span> · <b>estoque pago</b> <span class="check">✓</span></li>
+        <li>valor do estoque: <b>R$500 mil a custo</b> · <b>R$1 mi a preço de venda</b> (média) <span class="check">✓</span></li>
+        <li><b>Zinzane</b>: private label que a Margiota fabricou; a Zinzane está em RJ, e o estoque é da Margiota · <b>8.000 peças em 6 modelos</b>, grade completa <span class="check">✓</span></li>
         <li>Zinzane é marca <b>AB</b>, mas hoje vende para <b>BC</b> a <span class="hp">preço de queima</span> · no futuro isso muda</li>
-        <li><b>Sawari</b>: muita peça, "modinha", <b>ticket baixo</b> → puxa o ticket médio pra R$50</li>
+        <li><b>Sawary</b>: muita peça, "modinha" (mais tops, 100 a 200 peças por modelo), <b>ticket baixo</b> → puxa o ticket médio para baixo</li>
         <li>Vanessa: 25+ anos de moda · já fez <b>R$14–15 mi/ano</b> · 30–40 mil peças/mês · private label p/ Planet Girls, Zinzane, M.Officer</li>
         <li>Zinzane pode ser vendido <b>como Margiota</b> <span class="check">✓</span> <span class="r">· etiquetas: ainda não sabemos</span></li>
-        <li>hoje fatura <span class="hl">~R$16k/mês em média</span>, somando todos os canais</li>
-        <li>vende hoje por <b>5 caminhos</b>, com pouca maturidade; o <b>outlet de Barueri</b> puxa a fila</li>
-        <li class="r">sem ICP declarado · sem tocada de diretoria → atropela processos</li>
+        <li>out/2026: <span class="hl">vendeu R$14,2 mil e gastou R$29,7 mil</span> (sem pró-labore)</li>
+        <li>vende hoje por <b>5 caminhos</b>, com pouca maturidade; o <b>outlet de Barueri</b> abriu há cerca de 2 semanas</li>
+        <li class="r">ICP ainda não declarado · oportunidade: rotina de gestão com planejamento e acompanhamento</li>
       </ul>
     </div>
     <div class="sticky"><b>Prioridade nº 1</b><br>
@@ -122,7 +123,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
   <div class="grid3">
     <div class="box t1 b">
       <h3><span class="num">1</span>Caixa (quick)</h3>
-      <ul><li><b>outlet Barueri</b> <span class="check">✓</span> <span class="cv">← puxa a fila</span></li><li>site <span class="check">✓</span></li><li>atacado <span class="check">✓</span></li><li>lives no Insta <span class="r">(baixo)</span></li><li>consultoras <span class="check">✓</span></li></ul>
+      <ul><li><b>outlet Barueri</b> <span class="check">✓</span> <span class="cv">← recém-aberto</span></li><li>site <span class="check">✓</span></li><li>atacado <span class="check">✓</span></li><li>lives no Insta <span class="r">(baixo)</span></li><li>consultoras <span class="check">✓</span></li></ul>
       <p class="r" style="font-size:16px">gerar caixa no curto prazo</p>
     </div>
     <div class="box t2" style="color:var(--red)">
@@ -139,12 +140,12 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     </div>
   </div>
 
-  <p class="cv r" style="margin-top:14px">→ não dá pra entregar consultoras sem o planejamento estratégico. Um sustenta o outro.</p>
+  <p class="cv r" style="margin-top:14px">→ o projeto de consultoras se apoia no planejamento estratégico. Um sustenta o outro.</p>
   <div class="legend">
     <span class="b">azul = o que sabemos</span>
     <span class="r">vermelho = dúvida / alerta</span>
     <span><span class="hl">amarelo</span> = prioridade</span>
-    <span>"?" = hipótese a validar com ela</span>
+    <span>"?" = pendente de alinhamento com a Vanessa</span>
   </div>
 </section>
 
@@ -155,18 +156,19 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 
   <div class="grid2">
     <div class="box t1 b">
-      <h3>out/2026</h3>
-      <p>$ entrou → ______</p>
-      <p>$ saiu → ______</p>
+      <h3>out/2026 <span class="check">✓</span></h3>
+      <p>$ entrou → <b>R$14.163,00</b></p>
+      <p>$ saiu → <b>R$29.700,09</b> <span class="cv">(sem pró-labore)</span></p>
+      <p class="r">resultado → <b>−R$15.537</b> no mês</p>
     </div>
     <div>
       <p class="cv b">$ saiu, abrindo:</p>
       <ul>
-        <li>aluguel <span class="b">(água / luz)</span></li>
-        <li>pessoas / salários</li>
-        <li>terceiros <span class="b">(Contravento, agência de mkt)</span></li>
-        <li>dívidas <span class="r">← quanto/mês e até quando?</span></li>
-        <li>impostos</li>
+        <li>custos fixos: <b>R$15.000/mês</b> <span class="check">✓</span> <span class="b">(aluguel, água/luz, pessoas, prestadores)</span></li>
+        <li>outlet: <b>R$6.000/mês</b> (vendedora R$2.500 + aluguel R$3.500) <span class="r">← dentro dos R$15 mil?</span></li>
+        <li>dívidas: só <b>acordos trabalhistas</b> <span class="r">← valores e prazos: planilha a enviar</span></li>
+        <li class="r">diferença de ~R$14.700 entre gastos e fixos: o que é?</li>
+        <li>pró-labore da Vanessa: <span class="r">fora da conta (Bloco 4)</span></li>
       </ul>
     </div>
   </div>
@@ -174,38 +176,39 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
   <svg class="ar" aria-hidden="true"><use href="#dn"/></svg>
 
   <div class="row" style="justify-content:center">
-    <span class="box t2 math b">média custo/mês</span>
+    <span class="box t2 math b">R$29,7 mil/mês</span>
     <svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
     <span class="math">× 14</span>
     <svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
-    <span class="box t1 math"><span class="hl">custo-diretriz 2027</span></span>
+    <span class="box t1 math"><span class="hl">R$415,8 mil = custo-diretriz 2027</span></span>
   </div>
+  <p class="cv b" style="text-align:center">só com os fixos: R$15 mil × 14 = R$210 mil · a base certa depende da abertura dos R$29,7 mil</p>
   <p class="cv" style="text-align:center">×14 = 12 meses + 13º + contas de fim de ano + inflação + gordurinha</p>
 
   <div class="grid2" style="margin-top:16px">
-    <div class="sticky pink"><b>Atenção</b><br>
-      R$ de custo ≠ R$ de venda.<br>
-      <b>faturamento mínimo = custo do ano ÷ margem que sobra</b><br>
-      venda de consultora paga 30% de comissão → sobra menos por peça pra cobrir custo.
+    <div class="sticky pink"><b>Estoque pago muda a conta</b><br>
+      cada peça vendida vira caixa: o custo dela já foi desembolsado.<br>
+      <b>empatar o mês = vender ~R$30 mil líquidos</b> (depois de comissão, imposto e frete)<br>
+      → cerca do <b>dobro</b> de outubro, antes do pró-labore.
     </div>
     <div>
-      <p class="cv r">Pergunta-chave:</p>
-      <p>o estoque está <b>quitado</b>?<br>ou ainda deve algo dele (fornecedor, Zinzane, banco)?</p>
-      <p class="r">se deve → a necessidade de caixa aumenta</p>
+      <p class="cv r">estoque quitado? <span class="check">✓ pago</span></p>
+      <p>margem média: custo R$500 mil × venda R$1 mi → a peça vende por <b>~2× o custo</b></p>
+      <p class="r">na consultora, 30% de comissão sai dessa diferença</p>
     </div>
   </div>
 
   <svg class="ar" aria-hidden="true"><use href="#dn"/></svg>
   <div class="grid2">
-    <div class="sticky green"><b>Hoje entra ~R$16k/mês</b><br>
-      isso cobre o custo de ficar de pé? <span class="r">(primeira conta a fazer)</span><br>
-      R$16k × 12 ≈ <b>R$192k/ano</b>
+    <div class="sticky green"><b>Hoje entra ~R$14–16 mil/mês</b><br>
+      cobre o custo de ficar de pé? <span class="r">não: falta ~R$15,5 mil/mês</span><br>
+      R$14,2 mil × 12 ≈ <b>R$170 mil/ano</b>
     </div>
     <div>
-      <p class="math">R$16k ÷ R$50 ≈ <b>320 peças/mês</b><br>25.000 ÷ 320 ≈ <span class="hl">78 meses ≈ 6,5 anos</span></p>
-      <p class="cv r">nesse ritmo, o estoque leva mais de 6 anos pra sair</p>
+      <p class="math">R$1 mi (preço de venda) ÷ R$14,2 mil/mês<br>≈ <span class="hl">70 meses ≈ 6 anos</span></p>
+      <p class="cv r">nesse ritmo, o estoque leva mais de 6 anos para sair</p>
       <p>→ o plano precisa <b>multiplicar</b> peças/mês ou ticket, não só organizar</p>
-      <p class="cv">(lembrando: ela já fez R$14–15 mi/ano)</p>
+      <p class="cv">(referência: a operação já faturou R$14–15 mi/ano)</p>
     </div>
   </div>
   <p class="cv b" style="text-align:center;margin-top:10px">entender custos → projetar 2027 → depois, <span class="hl">mês a mês</span>, com acompanhamento quinzenal</p>
@@ -221,27 +224,29 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     <div class="box t1">
       <h3>Contar</h3>
       <ul>
-        <li>quantas peças? <b class="b">~25 mil</b> <span class="cv">(estimativa dela)</span> → contar de verdade</li>
+        <li>quantas peças? <b class="b">~25 mil</b> <span class="cv">(estimativa)</span> → contagem por tipo <span class="r">pendente</span></li>
         <li>de quê? (vestido, calça, blazer…)</li>
-        <li>quais tamanhos / grade?</li>
-        <li>Zinzane: quantas peças, de verdade? <span class="r">(5 modelos?)</span></li>
-        <li>valor a <b>custo</b> × a <b>preço sugerido</b></li>
-        <li>onde está guardado e quanto custa guardar?</li>
+        <li>grade: <b>completa</b> <span class="check">✓</span></li>
+        <li>Zinzane: <b>8.000 peças em 6 modelos</b> (~1.300 por modelo) <span class="check">✓</span></li>
+        <li>Sawary: mais tops, 100 a 200 por modelo · <span class="r">quantos modelos e peças no total?</span></li>
+        <li>valor: <b>R$500 mil a custo</b> · <b>R$1 mi a preço de venda</b> <span class="check">✓</span></li>
+        <li>onde está guardado e quanto custa guardar? <span class="r">pendente</span></li>
       </ul>
     </div>
     <div>
       <h3>Dois estoques, duas lógicas</h3>
       <p><span class="hg">Zinzane</span> · marca AB, hoje em <b>queima para BC</b> · ticket maior, menos peças<br>→ site (onde já está) · consultoras · lives</p>
-      <p><span class="hp">Sawari</span> · modinha, muita peça, ticket baixo<br>→ outlet · atacado em lote · lives de oferta</p>
-      <p class="r" style="font-size:16px;line-height:26px">"maior estoque" da Zinzane = em valor? (em peças parece ser a Sawari)</p>
+      <p><span class="hp">Sawary</span> · modinha, muita peça, ticket baixo<br>→ outlet · atacado em lote · lives de oferta</p>
+      <p class="r" style="font-size:16px;line-height:26px">conta a fechar: 8.000 Zinzane a ~R$150 já somariam R$1,2 mi, acima do R$1 mi total. Qual preço entra no "R$1 mi a preço de venda"?</p>
+      <p style="font-size:16px;line-height:26px">consultoras: a Zinzane tem <b>só 6 modelos</b> → pouca variedade para recompra. O que completa o catálogo?</p>
       <p class="cv r">cada bloco → canal → preço mínimo → prazo</p>
     </div>
   </div>
 
   <div class="sticky" style="margin-top:14px;max-width:560px">
-    <b>Zap × site: mesma peça, mesmo preço</b><br>
+    <b>WhatsApp × site: mesma peça, mesmo preço</b><br>
     consultoras já venderam <b>Zinzane</b>, ao mesmo preço do site (R$399–549).<br>
-    não é briga de preço, é <b>briga de canal</b>: a mesma cliente pode comprar nos dois, e na consultora a Margiota paga 30%.<br>
+    a questão não é de preço, é de <b>canal</b>: a mesma cliente pode comprar nos dois, e na consultora a Margiota paga 30%.<br>
     → definir <span class="hl">quem é a cliente de cada canal</span> e o que cada um vende<br>
     <span class="r">hoje é tudo queima para BC; quando a Margiota voltar ao AB, site e consultora vão precisar de papéis diferentes</span>
   </div>
@@ -253,9 +258,9 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
   <h2>Canais: 2026 → 2027</h2>
 
   <div class="grid3">
-    <div class="box t2 b"><h3><span class="num">0</span>Outlet Barueri</h3><p><span class="hl">hoje puxa a fila</span></p><p style="font-size:16px;line-height:26px">pede: ponto, equipe, vitrine girando · custo fixo de loja <span class="r">?</span></p></div>
+    <div class="box t2 b"><h3><span class="num">0</span>Outlet Barueri</h3><p><span class="hl">aberto há ~2 semanas</span></p><p style="font-size:16px;line-height:26px">custo: <b>R$6 mil/mês</b> (vendedora + aluguel) → precisa vender mais que isso, líquido, só para se pagar</p></div>
     <div class="box t1 b"><h3><span class="num">1</span>Site</h3><p>mulher AB</p><p style="font-size:16px;line-height:26px">pede: mkt, conteúdo, mídia, constância</p></div>
-    <div class="box t2 b"><h3><span class="num">2</span>Atacado</h3><p>quem compra? <span class="r">?</span></p><p style="font-size:16px;line-height:26px">pede: carteira, lote, desconto → caixa mais rápido</p></div>
+    <div class="box t2 b"><h3><span class="num">2</span>Atacado</h3><p>quem compra? <span class="r">pendente</span></p><p style="font-size:16px;line-height:26px">preço: "20% do valor de outlet" <span class="r">(20% de desconto ou 20% do preço?)</span> · caixa rápido em lote</p></div>
     <div class="box t1 b"><h3><span class="num">3</span>Consultoras</h3><p>mulher BC</p><p style="font-size:16px;line-height:26px">pede: recrutar, treinar, líder → caixa lento no início</p></div>
     <div class="box t2 b"><h3><span class="num">4</span>Lives no Insta</h3><p><span class="r">baixo faturamento</span></p><p style="font-size:16px;line-height:26px">pede: constância, roteiro, oferta de live · pode virar vitrine das consultoras <span class="r">?</span></p></div>
   </div>
@@ -265,7 +270,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     <svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
     <span class="math"><span class="hl">meta Δ 2027</span></span>
   </div>
-  <p class="cv r" style="text-align:center">cada canal pede foco, tempo e investimento diferentes → com ~R$16k/mês, não dá pra acelerar os 5 ao mesmo tempo</p>
+  <p class="cv r" style="text-align:center">cada canal pede foco, tempo e investimento diferentes → com ~R$14–16 mil/mês, não dá para acelerar os 5 ao mesmo tempo</p>
 
   <div class="tri">
     <div class="box t1"><h3 class="b">Tri 1</h3>caixa: outlet puxando<br>+ atacado + consultoras<br><span class="r">piloto?</span></div>
@@ -275,7 +280,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
   </div>
 
   <div class="sticky green" style="margin-top:18px;max-width:600px">
-    <b>ICP: brain com ela</b><br>desenhar a mulher de <b>cada</b> canal, com detalhes: quem é, onde está, quanto gasta, por que compra. Uma por canal (outlet · site · atacado · lives · consultora).
+    <b>ICP: brain com a Vanessa</b><br>desenhar a mulher de <b>cada</b> canal, com detalhes: quem é, onde está, quanto gasta, por que compra. Uma por canal (outlet · site · atacado · lives · consultora).
   </div>
 </section>
 
@@ -289,7 +294,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
       <h3>Como funciona (workshop 24/11)</h3>
       <ul>
         <li>5 passos: cliente escolhe pela foto → paga → pedido cai na Margiota → Margiota despacha → consultora recebe comissão</li>
-        <li>vende pelo zap, <b>sem estoque, sem loja</b></li>
+        <li>vende pelo WhatsApp, <b>sem estoque, sem loja</b></li>
         <li>comissão de <b>15% a 40%</b> conforme a peça (média 30%)</li>
         <li>preço médio da peça: <b>R$150</b></li>
         <li><span class="hl">entrada: R$297</span> (ou 12× R$30,72) = curso online + acesso ao estoque</li>
@@ -306,19 +311,19 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
       <p class="cv">→ promessa realista por fase, senão vira frustração e abandono</p>
       <p style="color:var(--ink)"><b>E se a peça sair a R$50</b> (ticket médio de hoje)? 30% = R$15 → R$3k pede <b>200 peças/mês</b> (~9/dia). Não fecha.</p>
       <p class="cv">→ a consultora precisa de peças que sustentem ~R$150</p>
-      <p style="color:var(--ink)"><b>O nó, em parte desfeito:</b> hoje a consultora vende <b>Zinzane a preço de queima</b> para a mulher BC (o R$150 do workshop? <span class="r">confirmar</span>).<br>
+      <p style="color:var(--ink)"><b>O nó, em parte desfeito:</b> hoje a consultora vende <b>Zinzane a preço de queima</b> para a mulher BC (o R$150 do workshop? <span class="r">pendente de alinhamento com a Vanessa</span>).<br>
       Mas a Zinzane acaba e a queima não é o futuro: <span class="hl">quando ela acabar, o que a consultora vende?</span> → liga com o Projeto Margiota (coleção nova)</p>
     </div>
   </div>
 
   <div class="grid2" style="margin-top:12px">
     <div>
-      <svg class="pyr" viewBox="0 0 360 250" role="img" aria-label="Pirâmide: dona e Contravento no topo, líderes no meio, consultoras na base">
+      <svg class="pyr" viewBox="0 0 360 250" role="img" aria-label="Pirâmide: Vanessa e Contravento no topo, líderes no meio, consultoras na base">
         <g fill="none" stroke="#1c3d8c" stroke-width="2.6" stroke-linejoin="round" filter="url(#w)">
           <path d="M180 10L345 238L15 240Z"/><path d="M96 126L264 124"/><path d="M53 186L307 184"/>
         </g>
         <g font-family="Caveat,cursive" font-weight="700" fill="#1c3d8c" text-anchor="middle">
-          <text x="180" y="92" font-size="21">dona +</text><text x="180" y="112" font-size="19">Contravento</text>
+          <text x="180" y="92" font-size="21">Vanessa +</text><text x="180" y="112" font-size="19">Contravento</text>
           <text x="180" y="163" font-size="24">líderes</text>
           <text x="180" y="222" font-size="26">consultoras</text>
         </g>
@@ -330,7 +335,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
       <p><span class="num b">0</span><b>Piloto pequeno</b>: régua de entrada, kit, treino, meta de ativação</p>
       <p><span class="num b">1</span><b>Líderes</b>: as melhores do piloto puxam grupos</p>
       <p><span class="num b">2</span><b>Escala</b>: só depois que a régua provar que funciona</p>
-      <p class="cv r">critério pra mudar de fase: % que vende · peças/semana · quem continua após 30/60/90 dias</p>
+      <p class="cv r">critério para mudar de fase: % que vende · peças/semana · quem continua após 30/60/90 dias</p>
     </div>
   </div>
 
@@ -342,9 +347,9 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     <div class="box t1 g">
       <h3 class="g">O workshop já tem ✓</h3>
       <ul style="color:var(--ink)">
-        <li>história forte da Vanessa (credibilidade)</li>
+        <li>a trajetória da Vanessa (credibilidade)</li>
         <li>método simples: modelo · conta · lista · plano</li>
-        <li>roteiro de conversa no zap</li>
+        <li>roteiro de conversa no WhatsApp</li>
         <li>plano de 90 dias em 3 tempos</li>
         <li>filtro "é para / não é para"</li>
         <li>entrada paga = pele em jogo</li>
@@ -354,7 +359,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
       <h3 style="color:var(--red)">O que falta ✗</h3>
       <ul style="color:var(--ink)">
         <li>operação: prazo, frete, troca, <b>quando cai a comissão</b></li>
-        <li>catálogo e grade disponíveis pra ela</li>
+        <li>catálogo e grade disponíveis para a consultora</li>
         <li>o que acontece <b>depois</b> da compra dos R$297: grupo, líder, meta semanal</li>
         <li>régua de ativação (quem não vende em 30 dias?)</li>
         <li>quanto do estoque cabe nesse canal</li>
@@ -362,21 +367,21 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     </div>
   </div>
   <div class="sticky pink" style="margin-top:14px;max-width:640px">
-    <b>"Sem risco" não é bem assim</b><br>
-    ela paga R$297 para entrar. Isso filtra bem, mas a promessa de R$3k precisa caber no plano de 90 dias. Se não couber, a frustração vira reclamação e afeta a imagem da marca.
+    <b>Entrada de R$297: cuidado com a promessa</b><br>
+    a consultora paga R$297 para entrar. Isso filtra bem, mas a promessa de R$3k precisa caber no plano de 90 dias. Se não couber, a frustração vira reclamação e afeta a imagem da marca.
   </div>
 </section>
 
 <!-- 6 -->
 <section class="page" id="ritual">
   <span class="pn">6</span>
-  <h2>Qual é o nosso sucesso?</h2>
+  <h2>Sucesso da Contravento</h2>
   <div class="grid2">
     <div class="box t1">
-      <p class="cv b">a Vanessa respondeu <span class="check">✓</span></p>
-      <p>sucesso da Contravento = <span class="hl">entregar o projeto das consultoras</span></p>
-      <p class="r">combinar o que é "entregue": só o projeto desenhado, ou consultoras ativas vendendo? → transformar em números (ex.: X ativas, Y peças/mês em 6 meses)</p>
-      <p class="cv">e mostrar que o planejamento estratégico é o chão do projeto: sem caixa, estoque e foco definidos, não há consultora que se sustente</p>
+      <p class="cv b">conforme alinhamento <span class="check">✓</span></p>
+      <p>o sucesso da Contravento é <span class="hl">entregar o projeto das consultoras</span></p>
+      <p class="r">pendente de alinhamento com a Vanessa: o critério de "entregue" (projeto desenhado ou consultoras ativas vendendo), em números (ex.: X ativas, Y peças/mês em 6 meses)</p>
+      <p class="cv">o planejamento estratégico é a base do projeto: sem caixa, estoque e foco definidos, não há consultora que se sustente</p>
     </div>
     <div class="sticky green"><b>Ritual quinzenal (já combinado)</b><br>
       mesmo dia e hora, a cada 15 dias:<br>
@@ -384,7 +389,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
       2. vendas por canal × meta<br>
       3. consultoras ativas<br>
       4. ações: <b>o quê · quem · até quando</b><br>
-      <span class="r">nada novo entra sem passar pelo ritual → fim do atropelo</span>
+      <span class="r">nada novo entra sem passar pelo ritual → decisões com dono e prazo</span>
     </div>
   </div>
 
@@ -408,12 +413,12 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 
   <h3>Próximos passos</h3>
   <div class="row cv">
-    <span>Diego rabisca</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
-    <span>Maria Candida revisa</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
-    <span class="hl">msg com perguntas</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
+    <span>rascunho Contravento</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
+    <span>revisão Contravento</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
+    <span class="hl">perguntas à Vanessa</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
     <span>brain de ICP</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
     <span>fechar os slides</span><svg class="arr" aria-hidden="true"><use href="#rt"/></svg>
-    <span><b>apresentar à dona</b></span>
+    <span><b>apresentação à Vanessa</b></span>
   </div>
 </section>
 
@@ -421,7 +426,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 <section class="page" id="destino">
   <span class="pn">7</span>
   <h2>Onde vamos chegar</h2>
-  <p class="cv b">ao final do exercício com ela: <span class="num">1</span>este caderno ✓ · <span class="num">2</span>one-page · <span class="num">3</span>planejamento em até 10 páginas</p>
+  <p class="cv b">ao final do trabalho: <span class="num">1</span>este caderno ✓ · <span class="num">2</span>one-page · <span class="num">3</span>planejamento em até 10 páginas</p>
 
   <h3>② One-page 2027 (esboço)</h3>
   <div class="op">
@@ -436,7 +441,7 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
     <div class="box t1"><h3>3 prioridades</h3>1. ______<br>2. ______<br>3. ______</div>
     <div class="box t2"><h3>Painel quinzenal</h3>caixa (entrou · saiu · 4 sem)<br>vendas por canal × meta<br>consultoras ativas</div>
     <div class="box t1" style="color:var(--red)"><h3 style="color:var(--red)">Plano B (2º sem)</h3><span style="color:var(--ink)">gatilho: se em maio o canal foco estiver &lt; __% da meta acumulada → realocar tempo e verba para ______</span></div>
-    <div class="box t2 wide"><h3>Riscos · Marcos</h3>riscos: caixa curto · conflito de canal · consultoras inativas · estoque que não gira · <b>queima vicia a cliente em preço baixo</b> (marca AB vendida como BC)<br>marcos: <span class="hl">junho = replanejar 2º semestre + 2028</span> (quiçá plano de 2 anos)</div>
+    <div class="box t2 wide"><h3>Riscos · Marcos</h3>riscos: caixa curto · conflito de canal · consultoras inativas · estoque que não gira · <b>a queima acostuma a cliente a preço baixo</b> (marca AB vendida como BC)<br>marcos: <span class="hl">junho = replanejar 2º semestre + 2028</span> (possivelmente um plano de 2 anos)</div>
   </div>
 
   <h3>③ Planejamento detalhado (até 10 páginas)</h3>
@@ -459,48 +464,79 @@ button{font:700 22px/1 Caveat,cursive;color:#fff;background:var(--blue);border:0
 
   <div class="sticky" style="margin-top:12px;max-width:640px">
     <b>Como o plano B funciona</b><br>
-    decidir <b>agora</b>, com ela, o gatilho e a troca: "se o site não chegar a X até maio, o 2º semestre vira consultoras/atacado". Assim a mudança de foco é regra combinada, não atropelo.
+    decidir <b>agora</b>, em conjunto, o gatilho e a troca: "se o site não chegar a X até maio, o 2º semestre vira consultoras/atacado". Assim a mudança de foco é uma regra combinada, decidida com dados.
   </div>
-  <p class="cv r" style="margin-top:12px">os "____" só se preenchem com as respostas da mensagem (folha 8) + o brain de ICP</p>
+  <p class="cv r" style="margin-top:12px">os "____" se preenchem com as respostas às perguntas (folha 8) + o brain de ICP</p>
 </section>
 
 <!-- 8 -->
 <section class="page" id="mensagem">
   <span class="pn">8</span>
-  <h2>Mensagem para a dona</h2>
-  <p class="cv b">pronta pra colar no zap · Bloco 1 é o urgente</p>
-  <button type="button" id="copy">Copiar mensagem</button><span class="ok" id="ok" role="status"></span>
-  <div class="msg" id="txt">Oi, Vanessa! Tudo bem?
-Para começarmos o planejamento com o pé no chão, separamos algumas perguntas em blocos. Não precisa responder tudo de uma vez; o Bloco 1 é o mais urgente. Se tiver extrato ou planilha, pode mandar do jeito que estiver.
+  <h2>Perguntas à Vanessa</h2>
+  <p class="cv b">respostas recebidas em dez/2026 · <span class="check">✓</span> respondida · <span class="b">◐</span> parcial · <span class="r">○</span> pendente</p>
 
-BLOCO 1 · CAIXA
-1. Quanto entrou e quanto saiu em outubro/2026?
-2. Quais são os custos fixos do mês hoje? (aluguel, água/luz, pessoas, prestadores como a agência de marketing)
-3. Existem dívidas com parcela mensal (fábrica, bancos, impostos)? Quanto por mês e até quando?
-4. O estoque está todo pago, ou ainda há algo a pagar dele?
+  <div class="sticky green" style="max-width:720px;margin:8px 0 18px"><b>O que as respostas já mostram</b><br>
+    1. outubro fechou com <b>−R$15,5 mil</b>, antes do pró-labore<br>
+    2. com o estoque pago, empatar pede <b>~R$30 mil/mês</b> de venda líquida, o dobro de hoje<br>
+    3. no ritmo atual, o estoque (R$1 mi a preço de venda) leva <b>~6 anos</b> para sair<br>
+    4. o outlet custa <b>R$6 mil/mês</b>: essa é a venda mínima para ele se pagar
+  </div>
 
-BLOCO 2 · ESTOQUE
-5. Você estimou umas 25 mil peças. Conseguimos uma contagem por tipo e tamanho, mesmo que aproximada?
-6. De quais tipos (vestido, calça, blazer…)? Quantas peças são Zinzane e quantas são Sawari? Qual o preço médio de cada?
-7. As peças Zinzane estão com a etiqueta deles? (para planejarmos a troca pela etiqueta Margiota)
-8. Em quais tamanhos?
-9. Quanto vale o estoque a preço de custo? E a preço de venda sugerido?
-10. Onde está guardado e quanto custa manter?
+  <div class="qa">
+    <h3>Bloco 1 · Caixa</h3>
+    <p><span class="check">✓</span> entrou e saiu em out/2026 → <b class="b">R$14.163,00 · R$29.700,09</b> (sem pró-labore)</p>
+    <p><span class="check">✓</span> custos fixos do mês → <b class="b">R$15.000,00</b></p>
+    <p><span class="b">◐</span> dívidas com parcela → <b class="b">só acordos trabalhistas</b> · valores e prazos: <span class="r">planilha a enviar</span></p>
+    <p><span class="check">✓</span> estoque pago? → <b class="b">sim</b></p>
 
-BLOCO 3 · VENDAS E TIME
-11. Quanto cada canal vendeu por mês em 2026: outlet, site, atacado, lives e consultoras? (a média de uns R$16 mil por mês no total está certa? E o ticket de uns R$50 é por peça ou por pedido?)
-12. O outlet de Barueri: quanto custa por mês (aluguel, equipe) e quanto vende?
-13. No atacado: para quem você vende hoje e com qual desconto?
-14. As consultoras já venderam Zinzane pelo mesmo preço do site: quantas consultoras venderam, quantas peças e em quanto tempo? No workshop o preço médio é de R$150: é o preço de queima da Zinzane? Qual a faixa de preço da queima?
-15. Na venda da consultora: quem emite a nota, quem envia, qual o prazo de entrega, quem cuida de troca? Quando a comissão é paga?
-16. Quantas mulheres já se inscreveram na turma que fecha sexta? O que acontece com elas depois da inscrição?
-17. Quem faz parte do time hoje? (nome, função, se é fixo ou terceiro)
+    <h3>Bloco 2 · Estoque</h3>
+    <p><span class="b">◐</span> contagem → <b class="b">~25 mil peças</b>; Sawary com mais tops, 100 a 200 por modelo · <span class="r">contagem por tipo pendente</span></p>
+    <p><span class="b">◐</span> Zinzane × Sawary → <b class="b">Zinzane: 8.000 peças em 6 modelos</b> · <span class="r">Sawary no total e preço médio de cada: pendente</span></p>
+    <p><span class="check">✓</span> grade → <b class="b">completa</b></p>
+    <p><span class="check">✓</span> valor do estoque → <b class="b">R$500 mil a custo · R$1 mi a preço de venda (média)</b></p>
+    <p><span class="r">○</span> etiquetas Zinzane · onde o estoque está guardado e quanto custa</p>
 
-BLOCO 4 · PARA CONVERSARMOS AO VIVO
-18. Quanto você precisa tirar por mês?
-19. Existe um preço mínimo abaixo do qual você não vende?
+    <h3>Bloco 3 · Vendas e time</h3>
+    <p><span class="r">○</span> vendas por canal em 2026 (outlet, site, atacado, lives, consultoras) · ticket por peça</p>
+    <p><span class="b">◐</span> outlet → <b class="b">custo R$6.000/mês</b> (vendedora R$2.500 + aluguel R$3.500) · vendas: <span class="r">aberto há 2 semanas, sem dado ainda</span></p>
+    <p><span class="b">◐</span> atacado → <b class="b">"20% do valor de outlet"</b> · <span class="r">para quem vende: pendente</span></p>
+    <p><span class="check">✓</span> consultoras vendem Zinzane pelo preço do site? → <b class="b">sim, do nosso site</b></p>
+    <p><span class="r">○</span> operação da venda da consultora (nota, envio, prazo, troca, comissão) · inscritas na 1ª turma · time</p>
 
-Obrigada! Com isso já montamos o diagnóstico.</div>
+    <h3>Bloco 4 · Ao vivo</h3>
+    <p><span class="r">○</span> quanto precisa tirar por mês · preço mínimo de venda</p>
+  </div>
+
+  <h3 style="margin-top:18px">Pauta da conversa</h3>
+  <p class="cv b">o que falta + o que as respostas abriram</p>
+  <button type="button" id="copy">Copiar pauta</button><span class="ok" id="ok" role="status"></span>
+  <div class="msg" id="txt">Vanessa, obrigada pelas respostas! Com elas já fechamos boa parte do diagnóstico. Para a nossa conversa, ficam estes pontos:
+
+CAIXA
+1. Os gastos de outubro foram R$29,7 mil e os fixos são R$15 mil. O que compõe os outros ~R$14,7 mil? (acordos trabalhistas, impostos, frete, marketing, compras…)
+2. O custo do outlet (R$6 mil/mês) já está dentro dos R$15 mil de fixos?
+3. Planilha dos acordos trabalhistas: valor por mês e até quando.
+4. Quanto você precisa tirar por mês de pró-labore?
+
+ESTOQUE
+5. O "R$1 milhão a preço de venda" considera qual preço: site, outlet ou queima? Só as 8 mil peças Zinzane a ~R$150 já somariam R$1,2 milhão.
+6. Sawary: quantos modelos e quantas peças no total? Qual o preço médio de venda de cada marca?
+7. As peças Zinzane estão com a etiqueta deles?
+8. Onde o estoque está guardado e quanto custa mantê-lo?
+
+CANAIS
+9. Como se dividiram os R$14,2 mil de outubro entre site, atacado, lives e consultoras? E o ticket médio por peça?
+10. Atacado: "20% do valor de outlet" é 20% de desconto sobre o preço do outlet, ou o atacado paga 20% desse preço? Para quem você vende hoje?
+11. Outlet: como foram as primeiras duas semanas de venda?
+
+CONSULTORAS
+12. Quantas mulheres se inscreveram na 1ª turma e quantas já venderam?
+13. A Zinzane tem 6 modelos: as consultoras vão trabalhar só com eles? Que outras peças podem completar o catálogo na faixa de ~R$150?
+14. Na venda da consultora: quem emite a nota, quem envia, qual o prazo de entrega, quem cuida da troca e quando a comissão é paga?
+
+TIME E PREÇO
+15. Quem faz parte do time hoje (nome, função, fixo ou terceiro)?
+16. Existe um preço mínimo abaixo do qual você não vende?</div>
 </section>
 
 </main>
